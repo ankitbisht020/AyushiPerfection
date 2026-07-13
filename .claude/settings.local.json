@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(\"/mnt/c/Program Files/nodejs/node.exe\" --version)",
+      "Bash(\"/mnt/c/Program Files/nodejs/npm.cmd\" install --silent)",
+      "Bash(curl -s -v localhost:3000/health)",
+      "Bash(ip route *)",
+      "Bash(curl -s -m 3 http://172.22.224.1:3000/health)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(powershell.exe -Command \"Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force\")",
+      "Bash(curl -s -m 2 localhost:27017)",
+      "Bash(\"/mnt/c/Program Files/nodejs/node.exe\" -e \"require\\('mongoose'\\)\")",
+      "Bash(apt list *)",
+      "Bash(mongosh ecommerce_cart *)"
+    ]
+  }
+}

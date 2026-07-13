@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-cart-backend",
+  "version": "1.0.0",
+  "description": "Backend assignment: E-commerce Add to Cart functionality",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.24.1"
+  }
+}
